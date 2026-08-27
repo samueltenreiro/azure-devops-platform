@@ -1,0 +1,16 @@
+prefix              = "azdevops"
+resource_group_name = "rg-azure-devops-platform"
+location            = "westeurope"
+alert_email         = "seu-email@exemplo.com"
+environment         = "production"
+
+container_cpu    = 0.5
+container_memory = "1Gi"
+min_replicas     = 1
+max_replicas     = 3
+
+tags = {
+  Project     = "azure-devops-platform"
+  Environment = "dev"
+  ManagedBy   = "Terraform"
+}

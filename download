@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+.venv
+venv
+.git
+.gitignore
+.github
+terraform
+scripts
+docs
+tests
+*.md
+.pytest_cache
+.DS_Store
